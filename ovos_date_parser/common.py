@@ -46,13 +46,13 @@ def _load_words(code: str) -> dict:
     p = f"{os.path.dirname(__file__)}/res/{code}/date_words.json"
     if not os.path.isfile(p):
         raise NotImplementedError(f"Unsupported language: {code} - please translate {p}")
-    with open(p) as f:
+    with open(p, encoding="utf-8") as f:
         return json.load(f)
 
 
 @lru_cache(maxsize=None)
 def _display_data() -> dict:
-    with open(_PACKAGE / "res" / "display_time.json") as f:
+    with open(_PACKAGE / "res" / "display_time.json", encoding="utf-8") as f:
         return json.load(f)
 
 

@@ -64,7 +64,8 @@ dependencies = [
     # 0.76.1a1 reads "24:00" as the end of the day, which the tests pin.
     # 0.78.2a1 reads the nb and nn "går" of "hei hvordan går det" as no date.
     # 0.78.5a1 reads nl "morgen van 3 tot 5 vanmiddag" with no exception.
-    "chronologia>=0.78.5a1",
+    # 0.84.2a1 keeps the hour in Italian dates like "il 3 novembre alle 5".
+    "chronologia>=0.84.2a1",
 ]
 dynamic = ["version"]
 

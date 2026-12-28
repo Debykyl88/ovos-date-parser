@@ -14,8 +14,9 @@ import pytest
 import ovos_date_parser as odp
 from ovos_date_parser.common import _display_data
 
-FROZEN = json.loads(gzip.open(
-    Path(__file__).parent / "data" / "nice_time_display.json.gz", "rt").read())
+with gzip.open(Path(__file__).parent / "data" / "nice_time_display.json.gz",
+               "rt", encoding="utf-8") as f:
+    FROZEN = json.load(f)
 COMBOS = [(False, False), (False, True), (True, False), (True, True)]
 #: day-period words and the like: no generic format
 KEEP_LEGACY = {"az"}

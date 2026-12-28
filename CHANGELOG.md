@@ -1,5 +1,21 @@
 # Changelog
 
+## [22.0.5a2](https://github.com/OpenVoiceOS/ovos-date-parser/tree/22.0.5a2) (2026-12-28)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-date-parser/compare/22.0.5a1...22.0.5a2)
+
+**Merged pull requests:**
+
+- test\(it\): require the Chronologia fix for dates with an hour [\#848](https://github.com/OpenVoiceOS/ovos-date-parser/pull/848) ([Debykyl88](https://github.com/Debykyl88))
+
+## [22.0.5a1](https://github.com/OpenVoiceOS/ovos-date-parser/tree/22.0.5a1) (2026-12-27)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-date-parser/compare/22.0.4a1...22.0.5a1)
+
+**Merged pull requests:**
+
+- fix: read duration and clock resources as UTF-8 on Windows [\#846](https://github.com/OpenVoiceOS/ovos-date-parser/pull/846) ([Debykyl88](https://github.com/Debykyl88))
+
 ## [22.0.4a1](https://github.com/OpenVoiceOS/ovos-date-parser/tree/22.0.4a1) (2026-12-26)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-date-parser/compare/22.0.3a3...22.0.4a1)
@@ -386,17 +402,9 @@
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-date-parser/compare/0.44.0a1...0.45.0a1)
 
-**Merged pull requests:**
-
-- feat: French, German, Dutch and Spanish times and more dates from chronologia [\#736](https://github.com/OpenVoiceOS/ovos-date-parser/pull/736) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
-
 ## [0.44.0a1](https://github.com/OpenVoiceOS/ovos-date-parser/tree/0.44.0a1) (2026-12-04)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-date-parser/compare/0.43.0a1...0.44.0a1)
-
-**Merged pull requests:**
-
-- feat: German nice\_date answers from chronologia [\#734](https://github.com/OpenVoiceOS/ovos-date-parser/pull/734) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
 
 ## [0.43.0a1](https://github.com/OpenVoiceOS/ovos-date-parser/tree/0.43.0a1) (2026-12-04)
 
