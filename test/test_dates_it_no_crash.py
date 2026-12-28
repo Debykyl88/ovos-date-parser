@@ -340,8 +340,7 @@ def test_il_followed_by_a_number_is_that_day_of_the_month(text, expected):
 
 
 @pytest.mark.parametrize("text,expected", [
-    _row("il 3 novembre alle 5", datetime(2026, 11, 3, 5),
-         marks=_defect("https://github.com/TigreGotico/chronologia/issues/1034")),
+    ("il 3 novembre alle 5", datetime(2026, 11, 3, 5)),
     ("il 15 marzo", datetime(2027, 3, 15)),
 ])
 def test_dates_with_a_month(text, expected):
